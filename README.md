@@ -1,6 +1,6 @@
 # Extreme Credit Card Fraud Escalation Detection using Machine Learning
 
-## 📌 Project Overview
+## Project Overview
 
 Financial institutions process millions of credit card transactions daily. While most transactions are legitimate, a very small fraction represent fraudulent behavior. These fraud events often occur in escalation phases — sudden deviations from normal spending patterns such as:
 
@@ -9,13 +9,13 @@ Financial institutions process millions of credit card transactions daily. While
 - Unusual geographic activity  
 - Repeated transaction failures followed by success  
 
-This project focuses on detecting **rare, extreme fraud escalation events** using machine learning and time-aware transaction analysis.
+This project focuses on detecting rare, extreme fraud escalation events using machine learning and time-aware transaction analysis.
 
 The objective is early fraud detection to enable proactive financial risk mitigation, minimize monetary losses, and protect customer trust.
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Develop a machine learning model that predicts fraudulent credit card transactions using transaction time-series data.
 
@@ -31,9 +31,9 @@ The model must:
 
 ---
 
-## 📊 Dataset Description
+## Dataset Description
 
-**Data Source:** Public Credit Card Fraud Dataset (e.g., Kaggle)
+Data Source: Public Credit Card Fraud Dataset (e.g., Kaggle)
 
 ### Dataset Characteristics
 - Highly imbalanced dataset  
@@ -47,7 +47,7 @@ The model must:
 
 ---
 
-## 🛠 Methodology
+## Methodology
 
 ### Step 1: Data Understanding
 - Analyze transaction distribution  
@@ -60,11 +60,11 @@ The model must:
 
 Key engineered features include:
 
-- **Transaction frequency** per time window  
-- **Velocity features** (rapid transactions in short time intervals)  
-- **Spending spike detection**  
-- **Behavioral deviation metrics**  
-- **Temporal aggregation features**  
+- Transaction frequency per time window  
+- Velocity features (rapid transactions in short time intervals)  
+- Spending spike detection  
+- Behavioral deviation metrics  
+- Temporal aggregation features  
 
 These features help capture fraud escalation patterns.
 
@@ -93,19 +93,19 @@ Models are compared using imbalance-aware performance metrics.
 
 ---
 
-## 📈 Evaluation Metrics
+## Evaluation Metrics
 
 Given the financial and customer impact of incorrect predictions, the following metrics are prioritized:
 
-- **Precision** → Reduce false fraud alerts  
-- **Recall** → Detect maximum fraud cases  
-- **F1-Score** → Balance precision and recall  
-- **ROC-AUC** → Overall classification performance  
-- **False Positive Rate** → Critical for customer experience  
+- Precision → Reduce false fraud alerts  
+- Recall → Detect maximum fraud cases  
+- F1-Score → Balance precision and recall  
+- ROC-AUC → Overall classification performance  
+- False Positive Rate → Critical for customer experience  
 
 ---
 
-## 🔎 Model Interpretability
+## Model Interpretability
 
 To ensure transparency and trust in financial systems:
 
@@ -117,7 +117,7 @@ The system is designed to assist human fraud investigators rather than fully aut
 
 ---
 
-## ⚙ Constraints and Assumptions
+## Constraints and Assumptions
 
 ### Constraints
 - Severe class imbalance  
@@ -131,7 +131,7 @@ The system is designed to assist human fraud investigators rather than fully aut
 
 ---
 
-## ⚖ Ethical Considerations
+## Ethical Considerations
 
 - Minimize false positives to avoid blocking legitimate customers  
 - Avoid bias toward specific demographics or regions  
@@ -140,7 +140,7 @@ The system is designed to assist human fraud investigators rather than fully aut
 
 ---
 
-## 🚀 Feasibility and Expected Impact
+## Feasibility and Expected Impact
 
 ### Feasibility
 - Lightweight ML models suitable for banking systems  
@@ -155,7 +155,7 @@ The system is designed to assist human fraud investigators rather than fully aut
 
 ---
 
-## 🔮 Future Work
+## Future Work
 
 - LSTM or Transformer-based time-series models  
 - Online learning for adaptive fraud detection  
@@ -164,6 +164,6 @@ The system is designed to assist human fraud investigators rather than fully aut
 
 ---
 
-## 📂 Project Status
+## Project Status
 
 This repository documents the methodology, assumptions, and experimental design for fraud escalation detection. Implementation and experiment logs will be added progressively.
